@@ -1,0 +1,72 @@
+/* App.css */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.app__main {
+  flex: 1;
+  animation: fadeIn 0.28s ease both;
+}
+
+/* Footer */
+.app__footer {
+  border-top: 1px solid var(--border);
+  background: rgba(4,4,14,0.7);
+  backdrop-filter: blur(16px);
+  padding: 2rem;
+}
+.app__footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+.app__footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.app__footer-logo {
+  width: 34px; height: 34px;
+  border-radius: 9px;
+  background: var(--grad-primary);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; color: #fff;
+  box-shadow: 0 0 12px rgba(99,102,241,0.35);
+}
+.app__footer-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  background: var(--grad-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.app__footer-by {
+  font-size: 0.62rem;
+  color: var(--text-3);
+  letter-spacing: 0.04em;
+  margin-top: 1px;
+}
+.app__footer-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.app__footer-chip {
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--text-3);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+}
+.app__footer-copy {
+  font-size: 0.62rem;
+  color: var(--text-3);
+  letter-spacing: 0.05em;
+}

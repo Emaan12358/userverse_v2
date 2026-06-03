@@ -1,0 +1,110 @@
+/* Loader.css */
+.loader-wrap {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.loader-spinner {
+  position: relative;
+  width: 56px; height: 56px;
+}
+.loader-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: var(--indigo);
+  animation: rotate 0.9s linear infinite;
+}
+.loader-ring--2 {
+  inset: 8px;
+  border-top-color: var(--fuchsia);
+  animation-duration: 1.3s;
+  animation-direction: reverse;
+}
+.loader-dot {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%,-50%);
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--violet);
+  box-shadow: 0 0 10px var(--violet);
+  animation: pulse-ring 1.5s ease-out infinite;
+}
+.loader-msg {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--text-3);
+  text-transform: uppercase;
+}
+
+/* Skeleton */
+.skel-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.skel {
+  border-radius: var(--radius);
+  background: linear-gradient(
+    90deg,
+    var(--surface) 25%,
+    var(--surface-2) 50%,
+    var(--surface) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite;
+}
+.skel-avatar  { width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0; }
+.skel-lines   { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.skel-line    { height: 10px; }
+.skel-line--lg { width: 55%; }
+.skel-line--md { width: 38%; }
+.skel-line--sm { width: 22%; }
+.skel-chip    { width: 80px; height: 24px; border-radius: 999px; flex-shrink: 0; }
+
+/* Error */
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.error-icon {
+  font-size: 2.5rem;
+  color: var(--rose);
+  filter: drop-shadow(0 0 12px var(--rose));
+}
+.error-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+.error-msg {
+  font-size: 0.75rem;
+  color: var(--text-3);
+  max-width: 340px;
+}
+.error-btn {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--border-hi);
+  border-radius: var(--radius);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+  transition: all var(--dur) var(--ease);
+}
+.error-btn:hover {
+  border-color: var(--indigo);
+  color: var(--indigo);
+}

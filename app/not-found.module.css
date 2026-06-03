@@ -1,0 +1,70 @@
+/* NotFound.css */
+.nf {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+  gap: 1rem;
+}
+.nf__glow {
+  position: absolute;
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(99,102,241,0.12), transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.nf__code {
+  font-size: clamp(5rem, 18vw, 10rem);
+  font-weight: 800;
+  line-height: 1;
+  background: var(--grad-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.05em;
+  animation: scaleIn 0.5s var(--ease-spring) both;
+}
+.nf__title {
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  font-weight: 800;
+  animation: fadeUp 0.4s 0.1s var(--ease) both;
+}
+.nf__sub {
+  color: var(--text-2);
+  max-width: 380px;
+  font-size: 0.9rem;
+  animation: fadeUp 0.4s 0.2s var(--ease) both;
+}
+.nf__btns {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  animation: fadeUp 0.4s 0.3s var(--ease) both;
+}
+.nf__btn-primary {
+  padding: 0.65rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-size: 0.88rem;
+  font-weight: 600;
+  background: var(--grad-primary);
+  color: #fff;
+  box-shadow: 0 0 24px rgba(99,102,241,0.3);
+  transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease-spring);
+}
+.nf__btn-primary:hover { opacity: 0.88; transform: translateY(-2px); }
+.nf__btn-ghost {
+  padding: 0.65rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-size: 0.88rem;
+  font-weight: 600;
+  border: 1px solid var(--border-hi);
+  color: var(--text-2);
+  transition: all var(--dur) var(--ease);
+}
+.nf__btn-ghost:hover { border-color: var(--indigo); color: var(--text); }
